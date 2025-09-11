@@ -1,0 +1,14 @@
+Durbin-Watson: 2.039348981425983
+
+VIF:
+           Feature      VIF
+             const 8.912825
+      tv_S_adstock 1.230066
+     ooh_S_adstock 1.263560
+   print_S_adstock 1.061140
+facebook_S_adstock 1.165369
+  search_S_adstock 1.647121
+competitor_sales_B 2.024531
+
+Shapiro-Wilk: Stat=0.5419557094573975, p=4.7204855966799104e-23
+Breusch-Pagan: LM Stat=11.257286912224991, LM p=0.0807427960193081, F Stat=1.9168136173424046, F p=0.07969594206829345
